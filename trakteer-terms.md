@@ -9,7 +9,7 @@ Ketentuan Layanan ini dapat diubah atau diperbaharui dari waktu ke waktu tanpa p
 ## II. Deskripsi/Tentang Kami
 Trakteer.id ("Trakteer") adalah platform monetisasi yang menghubungkan kreator digital ("Kreator") dengan para pendukung mereka ("Supporter") untuk memberikan dukungan finansial, membeli produk digital, maupun mengakses berbagai layanan dan fitur yang disediakan.
 
-Trakteer menyediakan beberapa layanan meliputi pemberian tip/traktiran, akses konten ekslusif bagi supporter melalui Trakteer Reward, pembelian produk digital melalui Trakteer Shop, dukungan khusus untuk siaran langsung bagi _live streamer_ melalui Trakteer Gift, dan fitur-fitur lainnya.
+Trakteer menyediakan beberapa layanan meliputi pemberian tip/Trakteeran, akses konten ekslusif bagi supporter melalui Trakteer Reward, pembelian produk digital melalui Trakteer Shop, dukungan khusus untuk siaran langsung bagi _live streamer_ melalui Trakteer Gift, dan fitur-fitur lainnya.
 
 Kami hanya bertindak sebagai penyedia teknologi dan fasilitator transaksi. Segala bentuk perjanjian, konten, dan/atau produk yang ditawarkan oleh Kreator merupakan tanggung jawab penuh Kreator yang bersangkutan. Kami tidak menjamin ketersediaan, kualitas, keakuratan, atau legalitas dari konten maupun produk yang disediakan oleh Kreator.
 
@@ -26,20 +26,21 @@ Kecuali secara tegas dinyatakan lain dalam Syarat dan Ketentuan ini, istilah-ist
 3. **"Anda"** dan/atau **"Pengguna"** adalah setiap individu atau badan hukum yang mengakses dan/atau menggunakan Platform, baik sebagai Pengunjung, Kreator, maupun Supporter terlepas Anda terdaftar dalam Platform atau tidak.
 4. **"Kreator"** adalah pengguna terdaftar yang membuat halaman di Platform untuk menerima dukungan finansial atau menjual produk/konten kepada Supporter.
 5. **"Supporter"** adalah pengguna yang memberikan dukungan finansial atau melakukan pembelian produk/konten dari Kreator melalui Platform.
-6. **"Tip/Traktiran"** adalah bentuk dukungan finansial dari Supporter kepada Kreator, yang dapat disertai akses ke reward tertentu sesuai pengaturan Kreator.
-7. **"Trakteer Gift"** adalah fitur yang memungkinkan Kreator untuk menerima dukungan finansial khusus saat melakukan siaran langsung melalui widget stream, tanpa memberikan akses ke reward.
-8. **"Trakteer Shop"** adalah fitur yang memungkinkan Kreator menjual produk digital kepada Supporter melalui Platform.
-9. **"Trakteer Merch"** adalah fitur yang memungkinkan Kreator menjual produk merchandise fisik kepada Supporter yang proses produksi dan pengirimannya ditangani oleh Platform.
-10. **"Trakteer Koin"** adalah mata uang virtual dalam Platform yang dapat digunakan oleh Supporter untuk memberikan dukungan kepada Kreator melalui berbagai fitur, termasuk namun tidak terbatas pada Tip, Gift, Shop, dan Merchandise, serta hanya berlaku di dalam Platform sesuai dengan ketentuan yang ditetapkan oleh Trakteer.
-11. **"Verified Badge"** adalah tanda verifikasi yang diberikan kepada Kreator yang memenuhi persyaratan verifikasi dan dapat dicabut sewaktu-waktu oleh Kami.
-12. **"Referral System"** adalah program yang memberikan insentif kepada pengguna yang berhasil mengajak Kreator baru untuk bergabung dan aktif di Platform.
-13. **"Data Pribadi"** adalah setiap data atau informasi yang dapat mengidentifikasi secara langsung atau tidak langsung seseorang, yang diberikan oleh pengguna kepada Kami.
-14. **"Payment Gateway"** dan/atau **"Gerbang Pembayaran"** adalah layanan transaksi keuangan pihak ketiga yang bermitra dengan Trakteer untuk memproses pembayaran, pencairan dana, serta layanan transaksi lainnya.
-15. **"Hak Kekayaan Intelektual"** adalah semua hak hukum atas karya, merek, logo, desain, atau materi lain yang dilindungi hukum, baik milik Kami maupun Kreator.
-16. **"Mitra Pembayaran / Payment Gateway"** adalah penyedia layanan pembayaran pihak ketiga yang bekerja sama dengan Kami, termasuk namun tidak terbatas pada Midtrans, Xendit, iPay88, dan Flip Bisnis.
-17. **"Mitra Logistik"** adalah penyedia jasa pengiriman yang digunakan dalam proses pemenuhan pesanan terkait produk fisik (Layanan Trakteer Merch) di Platform.
-18. **"Keadaan Memaksa"** adalah keadaan yang berada di luar kendali para pihak yang menyebabkan terhambatnya pelaksanaan kewajiban berdasarkan Syarat dan Ketentuan ini, termasuk namun tidak terbatas pada bencana alam, perang, kerusuhan, kegagalan sistem, atau kebijakan pemerintah.
-19. **"Kebijakan Privasi"** adalah ketentuan yang mengatur cara Kami mengumpulkan, menggunakan, dan melindungi Data Pribadi pengguna, yang merupakan satu kesatuan dengan Syarat dan Ketentuan ini.
+7. **“Dukungan”** adalah bentuk apresiasi finansial yang diberikan oleh Supporter kepada Kreator melalui Platform dalam berbagai fitur, termasuk namun tidak terbatas pada Tip/Trakteeran, Gift, Shop, dan Merchandise.
+8. **"Tip/Trakteeran"** adalah bentuk dukungan finansial dari Supporter kepada Kreator, yang dapat disertai akses ke reward tertentu sesuai pengaturan Kreator.
+9. **"Trakteer Gift"** adalah fitur yang memungkinkan Kreator untuk menerima dukungan finansial khusus saat melakukan siaran langsung melalui widget stream, tanpa memberikan akses ke reward.
+10. **"Trakteer Shop"** adalah fitur yang memungkinkan Kreator menjual produk digital kepada Supporter melalui Platform.
+11. **"Trakteer Merch"** adalah fitur yang memungkinkan Kreator menjual produk merchandise fisik kepada Supporter yang proses produksi dan pengirimannya ditangani oleh Platform.
+12. **"Trakteer Koin"** adalah mata uang virtual dalam Platform yang dapat digunakan oleh Supporter untuk memberikan dukungan kepada Kreator melalui berbagai fitur, termasuk namun tidak terbatas pada Tip, Gift, Shop, dan Merchandise, serta hanya berlaku di dalam Platform sesuai dengan ketentuan yang ditetapkan oleh Trakteer.
+13. **"Verified Badge"** adalah tanda verifikasi yang diberikan kepada Kreator yang memenuhi persyaratan verifikasi dan dapat dicabut sewaktu-waktu oleh Kami.
+14. **"Referral System"** adalah program yang memberikan insentif kepada pengguna yang berhasil mengajak Kreator baru untuk bergabung dan aktif di Platform.
+15. **"Data Pribadi"** adalah setiap data atau informasi yang dapat mengidentifikasi secara langsung atau tidak langsung seseorang, yang diberikan oleh pengguna kepada Kami.
+16. **"Payment Gateway"** dan/atau **"Gerbang Pembayaran"** adalah layanan transaksi keuangan pihak ketiga yang bermitra dengan Trakteer untuk memproses pembayaran, pencairan dana, serta layanan transaksi lainnya.
+17. **"Hak Kekayaan Intelektual"** adalah semua hak hukum atas karya, merek, logo, desain, atau materi lain yang dilindungi hukum, baik milik Kami maupun Kreator.
+18. **"Mitra Pembayaran / Payment Gateway"** adalah penyedia layanan pembayaran pihak ketiga yang bekerja sama dengan Kami, termasuk namun tidak terbatas pada Midtrans, Xendit, iPay88, dan Flip Bisnis.
+19. **"Mitra Logistik"** adalah penyedia jasa pengiriman yang digunakan dalam proses pemenuhan pesanan terkait produk fisik (Layanan Trakteer Merch) di Platform.
+20. **"Force Mejeure"** dan/atau **"Gerbang Pembayaran"**adalah keadaan yang berada di luar kendali para pihak yang menyebabkan terhambatnya pelaksanaan kewajiban berdasarkan Syarat dan Ketentuan ini, termasuk namun tidak terbatas pada bencana alam, perang, kerusuhan, kegagalan sistem, atau kebijakan pemerintah.
+21. **"Kebijakan Privasi"** adalah ketentuan yang mengatur cara Kami mengumpulkan, menggunakan, dan melindungi Data Pribadi pengguna, yang merupakan satu kesatuan dengan Syarat dan Ketentuan ini.
 
 ## IV. Ketentuan Pengguna
 1. Persyaratan Umum
@@ -76,7 +77,7 @@ Kecuali secara tegas dinyatakan lain dalam Syarat dan Ketentuan ini, istilah-ist
 1. Ruang Lingkup Layanan
 
     Trakteer menyediakan platform daring yang memfasilitasi interaksi antara kreator konten dan pendukung (supporter) melalui berbagai bentuk layanan, termasuk namun tidak terbatas pada:
-    - **Tip/Traktiran** merupakan layanan pemberian dukungan dalam bentuk kontribusi dana yang dapat disertai akses reward tertentu dengan akses 30 hari yang diatur oleh kreator. Akses reward bersifat opsional. Dan layanan tip bersifat non-refundable.
+    - **Tip/Trakteeran** merupakan layanan pemberian dukungan dalam bentuk kontribusi dana yang dapat disertai akses reward tertentu dengan akses 30 hari yang diatur oleh kreator. Akses reward bersifat opsional. Dan layanan tip bersifat non-refundable.
     - **Trakteer Gift** merupakan layanan pemberian dukungan khusus bagi kreator yang melakukan siaran langsung (live streaming) melalui integrasi widget yang tersedia. Dukungan dengan menggunakan Trakteer Gift tidak disertai akses reward dan bersifat non-refundable.
     - **Trakteer Shop** merupakan layanan penjualan produk digital satuan dengan akses selamanya yang disediakan oleh kreator kepada pendukungnya.
     - **Trakteer Merch** merupakan layanan penjualan produk fisik yang diproduksi dan/atau didistribusikan melalui kerja sama antara Trakteer dan kreator.
@@ -115,7 +116,7 @@ Pengguna dilarang menggunakan layanan Trakteer.id untuk tujuan atau aktivitas ya
 2. Aktivitas Ilegal atau Menyesatkan
   - Penipuan, penggelapan, pencucian uang, carding, atau bentuk lain dari kejahatan finansial.
   - Memanfaatkan Trakteer.id untuk kegiatan perjudian, penjualan barang/jasa ilegal, atau transaksi yang dilarang oleh hukum.
-  - Mengarahkan pendukung untuk melakukan transaksi tip/gift/donasi kepada diri sendiri dengan metode pembayaran ilegal atau untuk tujuan memanipulasi saldo.
+  - Mengarahkan pendukung untuk melakukan transaksi tip/Trakteeran/gift kepada diri sendiri dengan metode pembayaran ilegal atau untuk tujuan memanipulasi saldo.
 
 3. Ancaman Keamanan dan Integritas Sistem
   - Melakukan peretasan, modifikasi sistem tanpa izin, injeksi skrip berbahaya, pencarian celah keamanan, atau aktivitas siber yang merugikan.
@@ -127,7 +128,7 @@ Pengguna dilarang menggunakan layanan Trakteer.id untuk tujuan atau aktivitas ya
 - Barang palsu, barang hasil pelanggaran merek, atau penjualan ilegal atas nama merek tertentu tanpa izin.
 - Produk atau layanan yang melanggar peraturan perundang-undangan, termasuk tetapi tidak terbatas pada alkohol, rokok, rokok elektrik, dan produk dewasa.
 
-5. Pelanggaran Lainnya
+1. Pelanggaran Lainnya
   - Menyalahgunakan program, fitur, atau mekanisme platform untuk keuntungan yang tidak sah.
   - Menjual, menggandakan, atau mengeksploitasi layanan Trakteer.id tanpa izin tertulis dari kami.
   - Mengunggah konten atau menjalankan aktivitas yang secara langsung atau tidak langsung merugikan reputasi Trakteer.id, kreator, atau pengguna lain.
@@ -210,7 +211,7 @@ Pengguna dilarang menggunakan layanan Trakteer.id untuk tujuan atau aktivitas ya
   - Dalam hal terjadi kendala atau perselisihan terkait pembayaran, Pengguna disarankan menghubungi penyedia pembayaran terkait, dengan tetap melaporkan kejadian tersebut ke tim dukungan Trakteer untuk tindak lanjut.
 
 3. Kebijakan pengembalian dana dan penahanan dana
-  - Dukungan (tip/donasi/akses reward) bersifat non-refundable atau tidak dapat dikembalikan dalam bentuk apa pun, kecuali diwajibkan oleh hukum yang berlaku.
+  - Dukungan (tip/Trakteeran) bersifat non-refundable atau tidak dapat dikembalikan dalam bentuk apa pun, kecuali diwajibkan oleh hukum yang berlaku.
   - Untuk pembelian melalui Trakteer Shop, kebijakan pengembalian dana sepenuhnya berada di bawah kebijakan Kreator, yang akan diinformasikan pada halaman produk.
   - Trakteer berhak menunda, menahan, atau membatalkan penyaluran dana jika ditemukan indikasi pelanggaran hukum, pelanggaran Ketentuan Layanan, atau adanya sengketa transaksi yang sedang berlangsung.
 
@@ -229,10 +230,10 @@ Pengguna dilarang menggunakan layanan Trakteer.id untuk tujuan atau aktivitas ya
 ## XI. Biaya Layanan
 1. Biaya Layanan
   - Kreator dikenakan biaya layanan oleh Trakteer untuk setiap transaksi di Platform, dengan rincian:
-    - Tip/Gift: 5% dari total dukungan yang diterima.
+    - Tip/Trakteeran: 5% dari total dukungan yang diterima.
     - Trakteer Shop: 5% - 10% dari total penjualan.
-    - Merchandise: 15% dari total keuntungan yang didapatkan oleh kreator.
-    - Gift Item Digital: 5% dari total transaksi.
+    - Trakteer Merch: 15% dari total keuntungan yang didapatkan oleh kreator.
+    - Trakteer Gift: 5% dari total transaksi.
   - Selain biaya layanan, akan dikenakan biaya gerbang pembayaran (payment gateway fee) sesuai dengan ketentuan penyedia layanan pembayaran pihak ketiga.
   - Biaya gerbang pembayaran dapat diatur oleh Kreator untuk dibebankan kepada Supporter atau ditanggung oleh Kreator, sebagaimana pilihan yang tersedia pada pengaturan akun.
   - Dalam hal biaya gerbang pembayaran dibebankan kepada Supporter, jumlah tersebut akan ditambahkan ke total nominal yang harus dibayar Supporter saat transaksi.
@@ -357,3 +358,30 @@ Apabila Anda memiliki saran, keluhan, atau keberatan terkait layanan Trakteer, s
   - Konten, karya, dan data lain yang terkait dengan akun dapat dihapus dari Platform.
   - Akses Anda ke semua layanan Trakteer akan dihentikan.
   - Saldo yang tersisa dapat ditarik sesuai prosedur yang berlaku, kecuali jika saldo tersebut diblokir karena pelanggaran hukum atau kebijakan.
+
+## XX. Force Majeure (Keadaan Memaksa) [?]
+1. Tentang Force Majeure
+  - Trakteer tidak bertanggung jawab atas keterlambatan, kegagalan, atau tidak terlaksananya sebagian maupun seluruh kewajiban sebagaimana diatur dalam Syarat dan Ketentuan ini apabila hal tersebut disebabkan secara langsung maupun tidak langsung oleh suatu keadaan memaksa (force majeure).
+  - Yang dimaksud dengan force majeure termasuk namun tidak terbatas pada: bencana alam (seperti gempa bumi, banjir, angin topan, kebakaran, atau letusan gunung berapi), perang, huru-hara, terorisme, kebijakan atau tindakan pemerintah, pemadaman listrik, gangguan jaringan telekomunikasi, kegagalan sistem perbankan atau pembayaran, serangan siber, serta keadaan lain di luar kendali wajar Trakteer.
+  - Selama periode terjadinya force majeure, kewajiban yang terhalang akan ditangguhkan untuk sementara waktu sampai keadaan memaksa tersebut berakhir. Trakteer akan berupaya sewajarnya untuk memulihkan layanan dan/atau melanjutkan kewajiban yang tertunda setelah keadaan memaksa berakhir.
+
+2. Penyelesaian Sengketa [?]
+  - Syarat dan Ketentuan ini diatur, ditafsirkan, dan dilaksanakan berdasarkan hukum Republik Indonesia.
+  - Setiap perselisihan, perbedaan pendapat, atau sengketa yang timbul dari atau sehubungan dengan penggunaan Platform terlebih dahulu akan diselesaikan secara musyawarah untuk mencapai mufakat. Apabila dalam jangka waktu 30 (tiga puluh) hari kalender sejak dimulainya upaya musyawarah tidak tercapai penyelesaian, maka sengketa tersebut akan diselesaikan melalui Pengadilan Negeri Kota Bandung [[[[Badan Arbitrase Nasional Indonesia / BANI]]]].
+
+## XXI. Penutup
+Syarat dan Ketentuan ini merupakan keseluruhan perjanjian yang berlaku antara Anda dengan Trakteer terkait penggunaan Platform, dan menggantikan semua komunikasi, pemahaman, atau perjanjian sebelumnya, baik tertulis maupun lisan.
+
+Apabila terdapat satu atau lebih ketentuan dalam Syarat dan Ketentuan ini yang dianggap tidak sah, batal, atau tidak dapat diberlakukan, maka ketentuan tersebut tidak memengaruhi keberlakuan ketentuan lainnya yang tetap sah dan mengikat.
+
+Tidak adanya penegakan atau keterlambatan penegakan suatu hak atau ketentuan oleh Trakteer tidak dapat ditafsirkan sebagai pelepasan hak tersebut.
+
+Syarat dan Ketentuan ini mulai berlaku efektif sejak tanggal [dd/mm/yyyy] dan dapat diperbarui dari waktu ke waktu sesuai kebijakan Trakteer.
+
+## TODO:
+
+- [ ]  Verified Badge
+- [ ]  Referral System
+- [x]  Force Mejeure
+- [ ]  Tentang Trakteer Merch
+- [ ]  Kebijakan Privasi (file berbeda)
