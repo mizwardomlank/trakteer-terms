@@ -349,7 +349,7 @@ Apabila Anda memiliki saran, keluhan, atau keberatan terkait layanan Trakteer, s
 
 2. Penutupan oleh Trakteer
   - Kami berhak menonaktifkan atau menghapus akun tanpa pemberitahuan sebelumnya apabila:
-    - Terjadi pelanggaran Syarat dan Ketentuan ini atau kebijakan lain yang berlaku.
+    - Terjadi pelanggaran Syarat dan K$$etentuan ini atau kebijakan lain yang berlaku.
     - Ada permintaan resmi dari pihak berwenang atau lembaga pemerintah.
     - Akun tidak aktif dalam jangka waktu yang lama.
     - Terindikasi adanya penipuan atau aktivitas ilegal.
