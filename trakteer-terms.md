@@ -367,7 +367,7 @@ Apabila Anda memiliki saran, keluhan, atau keberatan terkait layanan Trakteer, s
 
 2. Penyelesaian Sengketa [?]
   - Syarat dan Ketentuan ini diatur, ditafsirkan, dan dilaksanakan berdasarkan hukum Republik Indonesia.
-  - Setiap perselisihan, perbedaan pendapat, atau sengketa yang timbul dari atau sehubungan dengan penggunaan Platform terlebih dahulu akan diselesaikan secara musyawarah untuk mencapai mufakat. Apabila dalam jangka waktu 30 (tiga puluh) hari kalender sejak dimulainya upaya musyawarah tidak tercapai penyelesaian, maka sengketa tersebut akan diselesaikan melalui Pengadilan Negeri Kota Bandung [[[[Badan Arbitrase Nasional Indonesia / BANI]]]].
+  - Setiap perselisihan, perbedaan pendapat, atau sengketa yang timbul dari atau sehubungan dengan penggunaan Platform terlebih dahulu akan diselesaikan secara musyawarah untuk mencapai mufakat. Apabila dalam jangka waktu 30 (tiga puluh) hari kalender sejak dimulainya upaya musyawarah tidak tercapai penyelesaian, maka sengketa tersebut akan diselesaikan melalui Pengadilan Negeri Kota Bandung.
 
 ## XXI. Penutup
 Syarat dan Ketentuan ini merupakan keseluruhan perjanjian yang berlaku antara Anda dengan Trakteer terkait penggunaan Platform, dan menggantikan semua komunikasi, pemahaman, atau perjanjian sebelumnya, baik tertulis maupun lisan.
